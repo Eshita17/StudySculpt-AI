@@ -106,9 +106,10 @@ graph TD
 
 ## Assets
 
-- **Workflow Architecture Diagram**: `assets/architecture_diagram.png`
-- **Project Cover Page Banner**: `assets/cover_page_banner.png`
+![Cover Page Banner](assets/cover_page_banner.png)
+
+![Architecture Diagram](assets/architecture_diagram.png)
 
 ## Demo Script
 
-NAR-Script for presentation: See [DEMO_SCRIPT.txt](DEMO_SCRIPT.txt) for the narrated walkthrough.
+Full narrated walkthrough: see [DEMO_SCRIPT.txt](DEMO_SCRIPT.txt)
